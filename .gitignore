@@ -1,0 +1,6 @@
+output/
+study/
+__pycache__/
+*.pyc
+*.bundle.tar.gz
+BUILD-REPORT-1900.md
